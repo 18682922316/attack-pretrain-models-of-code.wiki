@@ -10,3 +10,7 @@ Defect-detection 任务substitute set 基于训练集相似性选择变量top200
 2022-7-27
 Defect-detection 任务substitute set 基于原作文章代码中的test_subs_0_2800 测试结果
 ![image](https://user-images.githubusercontent.com/32185954/181131943-09b61c4b-3484-4157-8bdb-87f6f3f22b8b.png)
+
+2022-7-29
+Defect-detection 任务substitute set 选择训练集变量top60 测试结果
+![image](https://user-images.githubusercontent.com/32185954/181864025-e124d4ff-4eae-4535-8ebb-448a7087f445.png)

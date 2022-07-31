@@ -18,3 +18,7 @@ Defect-detection 任务substitute set 选择训练集变量top60 测试结果
 2022-7-30：
 Defect-detection 任务substitute set 选择训练集变量top60 + 变量全位置重要性得分 测试结果
 ![image](https://user-images.githubusercontent.com/32185954/182003750-dadc8b08-5138-41b3-a2c4-5137f3b30326.png)
+![image](https://user-images.githubusercontent.com/32185954/182004481-f052ae80-1292-46f5-a3c2-fe4873c55796.png)
+![image](https://user-images.githubusercontent.com/32185954/182004531-498713f5-879c-4d9d-8ab1-1d0f9c427fd3.png)
+![image](https://user-images.githubusercontent.com/32185954/182004619-494cee83-6954-4177-9ce4-d317f2e17899.png)
+

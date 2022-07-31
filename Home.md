@@ -21,4 +21,10 @@ Defect-detection 任务substitute set 选择训练集变量top60 + 变量全位�
 ![image](https://user-images.githubusercontent.com/32185954/182004481-f052ae80-1292-46f5-a3c2-fe4873c55796.png)
 ![image](https://user-images.githubusercontent.com/32185954/182004531-498713f5-879c-4d9d-8ab1-1d0f9c427fd3.png)
 ![image](https://user-images.githubusercontent.com/32185954/182004619-494cee83-6954-4177-9ce4-d317f2e17899.png)
+![image](https://user-images.githubusercontent.com/32185954/182004657-0b07438f-4627-4049-8ba8-270ee38a4046.png)
+![image](https://user-images.githubusercontent.com/32185954/182004729-dcc00614-50eb-494a-9e76-b9fda7e0a0af.png)
+![image](https://user-images.githubusercontent.com/32185954/182004856-3fdafcd3-7d6d-433f-b566-b256eb9f7b48.png)
+![image](https://user-images.githubusercontent.com/32185954/182004881-1305a1fc-c3ec-47ff-a641-ae2fdd9a02bb.png)
+
+
 

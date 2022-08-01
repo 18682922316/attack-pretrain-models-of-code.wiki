@@ -26,5 +26,11 @@ Defect-detection 任务substitute set 选择训练集变量top60 + 变量全位�
 ![image](https://user-images.githubusercontent.com/32185954/182004856-3fdafcd3-7d6d-433f-b566-b256eb9f7b48.png)
 ![image](https://user-images.githubusercontent.com/32185954/182004881-1305a1fc-c3ec-47ff-a641-ae2fdd9a02bb.png)
 
+2022-8-1:
+Defect-detection 任务substitute set 选择训练集变量top60 + variance 重要性得分 测试结果
+![image](https://user-images.githubusercontent.com/32185954/182261464-2b384d18-fce4-492b-b8a8-54c1084383cb.png)
+
+
+
 
 

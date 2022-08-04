@@ -38,6 +38,9 @@ Defect-detection 任务substitute set 选择训练集变量top60 + mean 重要�
 Defect-detection 任务substitute set 选择训练集变量top60 + mean var重要性得分 测试结果
 ![image](https://user-images.githubusercontent.com/32185954/182730637-f58f1731-adec-4e47-b0cc-40eede31ca21.png)
 
+2022-8-4：
+Defect-detection 任务substitute set 选择训练集变量top60 + mean var （var 长度（1-5））重要性得分 测试结果
+![image](https://user-images.githubusercontent.com/32185954/182849585-fbe76b59-d696-4cf6-83a8-27118a97d89b.png)
 
 
 

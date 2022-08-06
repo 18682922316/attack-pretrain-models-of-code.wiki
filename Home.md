@@ -45,6 +45,8 @@ Defect-detection 任务substitute set 选择训练集变量top60 + mean var （v
 2022-8-5
 ![image](https://user-images.githubusercontent.com/32185954/183244092-95b4edee-59e0-4ad9-9eab-e1a14ccec7f9.png)
 
+![image](https://user-images.githubusercontent.com/32185954/183244118-fa2c6848-30e8-4d55-b368-6a0ce96cd362.png)
+
 
 
 

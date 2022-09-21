@@ -48,5 +48,6 @@ Defect-detection 任务substitute set no_fun_sim top60 + ims = mean + var （（
 ![image](https://user-images.githubusercontent.com/32185954/183244118-fa2c6848-30e8-4d55-b368-6a0ce96cd362.png)
 
 
+![image](https://user-images.githubusercontent.com/32185954/191402090-f6255235-3d98-432c-8996-9facdeaf657d.png)
 
 

@@ -80,9 +80,6 @@ td
 	mso-rotate:0;}
 .xl65
 	{border:.5pt solid windowtext;}
-.xl66
-	{text-align:center;
-	border:.5pt solid windowtext;}
 ruby
 	{ruby-align:left;}
 rt
@@ -104,9 +101,8 @@ rt
 
 
 
-  |   | Variable len | Variable Num
--- | -- | -- | --
-  | ASR | QT | original | Adv | mean | variance | mean | variance
+  | ASR | QT | varLen | advVarLen | len mean | len  variance | var num mean | var num   variance
+-- | -- | -- | -- | -- | -- | -- | -- | --
 bigclone+CodeBert | 28.67 | 2097196 | 5.91 | 6.21 | 1.32 | 2.02 | 6.86 | 18.85
 bigclone+GraphCodeBert | 15.35 | 1341877 | 5.5 | 5.93 | 1.45 | 2.49 | 6.95 | 18.99
 bigclone+CodeT5 | 29.2 | 2305430 | 6.25 | 6.61 | 1.32 | 2.72 | 7.65 | 25.57

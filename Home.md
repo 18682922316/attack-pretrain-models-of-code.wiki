@@ -11,10 +11,13 @@ Authorship:
 ![image](https://user-images.githubusercontent.com/32185954/200873743-7737e8f0-c61e-4a2b-a289-4b4934381537.png)
 
 Python800:
+
 ![image](https://user-images.githubusercontent.com/32185954/200873869-a9f77c82-1777-4a6a-b570-ddfb1d11eed6.png)
 
 C1000:
+
 ![image](https://user-images.githubusercontent.com/32185954/200874014-67e0398d-3eba-4f01-9979-10af93fc7b6e.png)
+
 
 
 

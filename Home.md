@@ -6,6 +6,10 @@
       2  RNNS-Smooth将第一轮TOPK 选择策略由random修改为为基于相似性，部分测试结果见最后一张表. 由结果看出，总体上修改后，没有random性能好
 
       3 另外，发现Victim Model Performance 中defect + Codebert 任务的ACC不对，是67.02
+java250:
+![image](https://user-images.githubusercontent.com/32185954/200872472-aa242467-ca0f-44ac-9716-837db8c2893c.png)
+authorship:
+
 
 Defense model 结果：
 <html xmlns:v="urn:schemas-microsoft-com:vml"

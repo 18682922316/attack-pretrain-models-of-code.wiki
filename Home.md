@@ -7,6 +7,126 @@
 
       3 另外，发现Victim Model Performance 中defect + Codebert 任务的ACC不对，是67.02
 
+Defense model 结果：
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:\Users\Z00534~1\AppData\Local\Temp\msohtmlclip1\01\clip.htm">
+<link rel=File-List
+href="file:///C:\Users\Z00534~1\AppData\Local\Temp\msohtmlclip1\01\clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{mso-header-data:&L&G&C&F&R文档密级;
+	mso-footer-data:&L&D&C华为机密，未经许可不得扩散&R第&P页，共&N页;
+	margin:1.0in .75in 1.0in .75in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;}
+.font5
+	{color:windowtext;
+	font-size:9.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font6
+	{color:windowtext;
+	font-size:12.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+tr
+	{mso-height-source:auto;
+	mso-ruby-visibility:none;}
+col
+	{mso-width-source:auto;
+	mso-ruby-visibility:none;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:12.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:middle;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{border:.5pt solid windowtext;}
+.xl66
+	{mso-number-format:"0\.00_ ";
+	border:.5pt solid windowtext;}
+ruby
+	{ruby-align:left;}
+rt
+	{color:windowtext;
+	font-size:9.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-char-type:none;
+	display:none;}
+-->
+</style>
+</head>
+
+<body link=blue vlink=purple>
+
+
+
+MHM | ASR | QT | samples | QT/per sample
+-- | -- | -- | -- | --
+clone+codeBert | 28.17 | 1215854 | 976 | 1245.75
+defect+codeBert | 92.23 | 171616 | 605 | 283.66
+authorship+codeBert | 43.26 | 108765 | 106 | 1026.08
+  |   |   |   |  
+RNNS-Smooth | ASR | QT | samples | QT/per sample
+clone+codeBert | 12.9 | 935347 | 976 | 958.35
+defect+codeBert | 95.37 | 170730 | 605 | 282.20
+authorship+codeBert | 51.88 | 161586 | 106 | 1524.40
+  |   |   |   |  
+RNNS-unlimited | ASR | QT | samples | QT/per sample
+clone+codeBert | 23.47 | 1287879 | 976 | 1319.55
+defect+codeBert | 96.52 | 167010 | 605 | 276.05
+authorship+codeBert | 71.69 | 125063 | 106 | 1179.84
+
+
+
+</body>
+
+</html>
+
 
 ALERT 算法结果
 <html xmlns:v="urn:schemas-microsoft-com:vml"

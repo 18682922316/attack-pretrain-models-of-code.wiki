@@ -1,5 +1,7 @@
 说明： 1 各个算法加上了有效攻击样本个数和平均每个攻击样本的query time，具体见下面各表. ALERT算法中的bigclone+GraphCodeBert的结果有刷新
+
       2  RNNS-Smooth将第一轮TOPK 选择策略由random修改为为基于相似性，部分测试结果见最后一张表. 由结果看出，总体上修改后，没有random性能好
+
       3 另外，发现Victim Model Performance 中defect + Codebert 任务的ACC不对，是67.02
 
 

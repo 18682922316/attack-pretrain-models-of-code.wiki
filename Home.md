@@ -1,5 +1,5 @@
 
-**# Response for Reviewer cjtq:**
+# **Response for Reviewer cjtq:**
 
 Q：The algorithm at a high level makes sense. However, the description is written poorly (3.3.2), almost impossible to understand the technical details.
 
@@ -13,7 +13,7 @@ Q:  Why for certain settings, RNNS-Direct is better than the other two is not cl
 
 A:  This is closely related to the distribution of the variables in the task in the independent semantic space. If a large number of semantically similar variables are distributed near the seed variables in the current iteration, it is likely that after variable replacement, the probability of the ground truth label does not decreases, the algorithm ends, and the attack finally fails. 
 
-**# Response for Reviewer kWkK:**
+# **Response for Reviewer kWkK:**
 
 Q: Common constraints in black-box adversarial attacks are the number of queries that can be fired by the attacker (as each query has associated cost and possibility of detection) and what information is available (e.g., only top label). The paper does not provide means to address these, limiting its applicability. The paper considers untargeted adversarial attacks only.
 

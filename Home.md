@@ -2,39 +2,50 @@
 **# Response for Reviewer cjtq:**
 
 Q：The algorithm at a high level makes sense. However, the description is written poorly (3.3.2), almost impossible to understand the technical details.
+
 A:    We have added a lot of content in the rebuttal revision to introduce the details of our algorithm. Please see  3.3.2
 
 Q: The attack is only based on variable renaming. It is not clear whether the technique can be extended to other forms of perturbation.
+
 A:  The core idea of our algorithm is to efficiently search for replacement variables in the huge search space according to the changes of model behavior. For attacks such as modifying the loop style and code inserting, they are rule based attacks. The search space is very limited, and we can directly use the traversal method to implement attacks. The advantages of our algorithm cannot be brought into play.
 
 Q: Why for certain settings, RNNS-Direct is better than the other two is not clear. I would encourage the authors to give some intuitive explanations.
+
 A: This is closely related to the distribution of the variables in the task in the independent semantic space. If a large number of semantically similar variables are distributed near the seed variables in the current iteration, it is likely that after variable replacement, the probability of the ground truth label does not decreases, the algorithm ends, and the attack finally fails. 
 
 **# Response for Reviewer kWkK:**
 
 Q: Common constraints in black-box adversarial attacks are the number of queries that can be fired by the attacker (as each query has associated cost and possibility of detection) and what information is available (e.g., only top label). The paper does not provide means to address these, limiting its applicability. The paper considers untargeted adversarial attacks only.
+
 A: Our algorithm limits the cost of the algorithm by limiting the number of iterations (6) and the number of candidate variables for each variable (60); We only used the top label of the victim model and its probability; Our paper only considers untargeted adversarial attacks and targeted adversarial attacks are the work we are studying.
 
 Q:For fair evaluation, comparison with baselines should be done with the same query budget. The current setup does not appear to do that and how the "query times" is calculated is not described properly. The paper claims that the proposed attack has 11/18 lowest QT but that is over three variables of the proposed attack. The MHM attack is actually better or comparable compared to the individual variations, right? Further, why is ALERT evaluated only on 9/18 models?
+
 A: In rebuttal revision, we have supplemented the definition of query time and the average query times required for each attack in each group of experiments,We use the average query time of each attack as the metric to evaluate the algorithm efficiency.We compared and evaluated the performance of Alert and MHM on 18 tasks，The experimental results show that RNNS outperforms MHM and ALERT in terms of ASR and QT. Specifically, RNNS achieves the best ASR and QT in 18 (out of 18) and 10 (out of 18) cases, respectively；
 
 Q:Are you considering all positions that a variable occurs in (Vars, Position)? Why are you referring to the first element as Vars if it is a single variable?
+
 A: Our algorithm considers the occurrence of a variable in multiple locations. In the original paper, the pseudo code of the algorithm was written incorrectly. In the new version, we have corrected these writing errors，  Please see our rebuttal revision Algorithm 1.
 
-Q:What do you mean by a group of pre-defined random variables？
+Q:What do you mean by a group of pre-defined random variables?
+
 A: We replace each variable with a group different-length names  and measure the variance of the output to measure its
 uncertainty. This group of variables is composed of 16 predefined variables with different lengths.
 
-Q: Line 3 second assignment is syntactically incorrect; Line 23  can be undefined before use;
+Q: Line 3 second assignment is syntactically incorrect; Line 23  can be undefined before use?
+
 A: The pseudo code of the algorithm was written incorrectly. In the new version, we have corrected these writing errors，  Please see our rebuttal revision Algorithm 1
 
 # **Response for Reviewer RhVp:**
 
-Q: Only considers variable name substitution？The proposed method considers only the variable name substitution. As the authors mentioned, there are other ways to keep the semantics unchanged such as modifying the loop style
+Q: Only considers variable name substitution？The proposed method considers only the variable name substitution. As the authors mentioned, there are other ways to keep the semantics unchanged such as modifying the loop style.
+
 A: The core idea of our algorithm is to efficiently search for replacement variables in the huge search space according to the changes of model behavior. For attacks such as modifying the loop style and code inserting, they are rule based attacks. The search space is very limited, and we can directly use the traversal method to implement attacks. The advantages of our algorithm cannot be brought into play.
 
 Q:It would be better to use some downstream tasks to show the effectiveness of the adversarial samples generated by replacing variable names. Currently, there are no corresponding experiments to demonstrate the practical usefulness of the generated adversarial code.
+
 A:The generated confrontation samples can be used for confrontation training to improve the robustness of the model. How to use the confrontation samples and the original samples for efficient training is a subject we are studying.
 
-Q: The experimental metrics ASR and QT are not presented and the reasons for using them are not explained？
+Q: The experimental metrics ASR and QT are not presented and the reasons for using them are not explained?
+
 A: In rebuttal revision, we have supplemented the definition of QT ,ASR and reasons for using them.

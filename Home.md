@@ -1,7 +1,7 @@
 
 **# Response for Reviewer cjtq:**
 
-Q：The algorithm at a high level makes sense. However, the description is written poorly (3.3.2), almost impossible to understand the technical details.
+**Q：**The algorithm at a high level makes sense. However, the description is written poorly (3.3.2), almost impossible to understand the technical details.
 
 A:    We have added a lot of content in the rebuttal revision to introduce the details of our algorithm. Please see  3.3.2
 

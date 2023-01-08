@@ -1,17 +1,14 @@
-2022.12.16
+ACL2022:
+UniXcoder: Unified Cross-Modal Pre-training for Code Representation
+Accelerating Code Search with Deep Hashing and Code Classification 
+Impact of Evaluation Methodologies on Code Summarization
+Modeling Hierarchical Syntax Structure with Triplet Position for Source Code Summarization
+ReACC: A Retrieval-Augmented Code Completion Framework 
+Towards Learning (Dis)-Similarity of Source Code from Program Contrasts
+UniXcoder: Unified Cross-Modal Pre-training for Code Representation 
+Code Synonyms Do Matter: Multiple Synonyms Matching Network for Automatic ICD Coding
+Compilable Neural Code Generation with Compiler Feedback The impact of lexical and grammatical processing on generating code fromnatural language
 
-![image](https://user-images.githubusercontent.com/32185954/208041579-fbc297eb-8229-490d-a840-54d7606625d5.png)
-
-结论：
-修改变量名后代码段 + 原始变量名 （通过attention机制）后Blue-4分数劣化非常明显
-
-复现python数据集结果
-![image](https://user-images.githubusercontent.com/32185954/206944046-48678932-3793-4955-a017-e76eb59ab61a.png)
-
-变量替换后python数据集结果
-![image](https://user-images.githubusercontent.com/32185954/206944162-c0ac463b-3e49-4581-bf87-ffc9e888e2ce.png)
-
-结论：
-1 复现结果和变量替换后结果都没有CodexGLUE的效果好(BLUE-4 19.06).
-2 变量替换后结果没有替换前效果好.
-
+IJCAL 2022
+CERT: Continual Pre-training on Sketches for Library-oriented Code Generation
+Lyra: A Benchmark for Turducken-Style Code Generation

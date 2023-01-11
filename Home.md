@@ -108,9 +108,8 @@ rt
 
 
 
-  | authorship   + codebert |  
--- | -- | --
   | acc | rnns_asr | mhm_asr | alert_asr
+-- | -- | -- | -- | --
 contrast learning | 90.62 | 19.81 | 23.58 | 14.28
 data augmentation | 68.87 | 21.34 | 14.6 | 15.73
 
@@ -119,3 +118,4 @@ data augmentation | 68.87 | 21.34 | 14.6 | 15.73
 </body>
 
 </html>
+

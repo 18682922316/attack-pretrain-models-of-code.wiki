@@ -1,6 +1,5 @@
-authorship + codebert
-
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
@@ -9,29 +8,22 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
 <link id=Main-File rel=Main-File
-href="file:///C:\Users\Z00534~1\AppData\Local\Temp\msohtmlclip1\01\clip.htm">
+href="file:///C:/Users/Z00534~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
-href="file:///C:\Users\Z00534~1\AppData\Local\Temp\msohtmlclip1\01\clip_filelist.xml">
+href="file:///C:/Users/Z00534~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
 @page
-	{margin:.75in .7in .75in .7in;
-	mso-header-margin:.3in;
-	mso-footer-margin:.3in;}
+	{mso-header-data:&L&G&C&F&R文档密级;
+	mso-footer-data:"&L&D&C华为保密信息\,未经授权禁止扩散&R第&P页，共&N页";
+	margin:.98in .75in .98in .75in;
+	mso-header-margin:.51in;
+	mso-footer-margin:.51in;}
 .font5
 	{color:windowtext;
 	font-size:9.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:宋体;
-	mso-generic-font-family:auto;
-	mso-font-charset:134;}
-.font6
-	{color:windowtext;
-	font-size:12.0pt;
 	font-weight:400;
 	font-style:normal;
 	text-decoration:none;
@@ -52,7 +44,7 @@ td
 	padding-left:1px;
 	mso-ignore:padding;
 	color:windowtext;
-	font-size:12.0pt;
+	font-size:11.0pt;
 	font-weight:400;
 	font-style:normal;
 	text-decoration:none;
@@ -68,26 +60,17 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl65
+.xl63
 	{text-align:center;}
-.xl66
-	{white-space:normal;}
-.xl67
+.xl64
 	{text-align:left;}
-.xl68
-	{border:.5pt solid windowtext;
-	white-space:normal;}
-.xl69
+.xl65
+	{border:.5pt solid windowtext;}
+.xl66
 	{text-align:center;
 	border:.5pt solid windowtext;}
-.xl70
-	{color:black;
-	font-weight:700;
-	text-align:center;
-	border:.5pt solid windowtext;}
-.xl71
-	{font-weight:700;
-	text-align:center;
+.xl67
+	{text-align:left;
 	border:.5pt solid windowtext;}
 ruby
 	{ruby-align:left;}
@@ -110,10 +93,12 @@ rt
 
 
 
-  | acc | rnns_asr | mhm_asr | alert_asr
+  | acc | mhm | alert | rnns
 -- | -- | -- | -- | --
-contrast learning | 90.62 | 19.81 | 23.58 | 14.28
-data augmentation | 68.87 | 21.34 | 14.6 | 15.73
+authorship+codebert | 68.87 | 14.6 | 15.73 | 21.34
+java250+codebert | 96.67 | 12.15 | 27.1 | 21.14
+defect+codebert_1 | 65.69 | 72.93 | 41.5 | 92.07
+defect+codebert_2 | 65.15 | NA | 78.38 | 98.38
 
 
 

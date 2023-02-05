@@ -97,6 +97,7 @@ authorship+CodeBert | 92.96 | 25.22 | 24.32 | 28.28
 
 </html>
 
+![image](https://user-images.githubusercontent.com/32185954/216797051-3f9a9c5c-8d66-4726-b1d0-53bd602778a7.png)
 
 
 2 增加对比loss的结果
@@ -196,6 +197,7 @@ authorship+CodeBert | 88.89 | 28.03 | 28.3 | 26.41
 </body>
 
 </html>
+![image](https://user-images.githubusercontent.com/32185954/216797068-09440930-da3c-4a4c-b241-7973a2d6b360.png)
 
 
 

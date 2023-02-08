@@ -1,3 +1,10 @@
+2023.2.8:输入拼接后实验结果
+
+![image](https://user-images.githubusercontent.com/32185954/217450688-6a821b95-c05a-416f-b309-0a56fe067a08.png)
+
+
+
+
 2023.2.5: 
 1 没有增加contrast loss的结果
 
